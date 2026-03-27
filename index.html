@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern TODO App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="todo-card">
+      <header class="card-header">
+        <div>
+          <p class="eyebrow">Stay on track</p>
+          <h1>My TODOs</h1>
+        </div>
+        <div class="date-box" id="dateBox" aria-live="polite"></div>
+      </header>
+
+      <form id="todoForm" class="todo-form" autocomplete="off">
+        <input
+          id="todoInput"
+          type="text"
+          placeholder="Add a task..."
+          maxlength="120"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <section class="progress-section">
+        <div class="progress-label-row">
+          <span>Progress</span>
+          <span id="progressText">0% Complete</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </section>
+
+      <ul id="todoList" class="todo-list" aria-label="Todo list"></ul>
+      <p id="emptyState" class="empty-state">No tasks yet. Add one to get started.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
